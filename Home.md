@@ -1,1 +1,3 @@
-This is a basic eCommerce Ruby on Rails project.
+This is a basic eCommerce Ruby on Rails project. The main idea of the application is that it services a specification part of the population. These would be families that have troubles accessing or purchasing good quality meals. Through a simple website families can purchase quality meals with discounted rates. 
+
+This application uses a PostgreSQL database. Users can choose from specific categories, create accounts, add to cart, and check out their order. The database contains user data and meal data.
